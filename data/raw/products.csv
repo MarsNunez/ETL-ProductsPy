@@ -16,8 +16,6 @@ id,title,category,price,rating,stock
 15,Wooden Bathroom Sink With Mirror,furniture,799.99,3.59,7
 16,Apple,groceries,1.99,4.19,8
 17,Beef Steak,groceries,12.99,4.47,86
-18,Cat Food,groceries,8.99,3.13,46
-19,Chicken Meat,groceries,9.99,3.19,97
 20,Cooking Oil,groceries,4.99,4.8,10
 21,Cucumber,groceries,1.49,4.07,84
 22,Dog Food,groceries,10.99,4.55,71
@@ -193,3 +191,5 @@ id,title,category,price,rating,stock
 192,Rolex Datejust Women,womens-watches,10999.99,2.86,4
 193,Watch Gold for Women,womens-watches,799.99,4.24,0
 194,Women's Wrist Watch,womens-watches,129.99,3.52,12
+18,Cat Food,groceries,8.99,3.13,46
+19,Chicken Meat,groceries,9.99,3.19,97
