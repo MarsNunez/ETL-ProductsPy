@@ -67,6 +67,24 @@ def transform_data(products):
 
     return df
 
+# ---------------------------------
+# PARTE 2.1 IMPLEMENTACION FUNCION EXTRACCION INCREMENTAL
+# ---------------------------------
+def load_existing_data():
+    file_path = Path("data/raw/products.csv")
+    if file_path.exists():
+        data = pd.read_csv(file_path)
+        return data
+    else:
+        df = pd.DataFrame(columns=["id", "title", "category", "price", "rating", "stock"])
+        return df
+
+def get_new_records(existing_df, new_df):
+    new_records = new_df[
+        ~new_df['id'].isin(existing_df['id'])
+    ]
+    return new_records
+
 # ----------------------------------
 # PARTE 3 LOAD DATA
 # ----------------------------------
